@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Mary Barnes",
+    "age": 57,
+    "address": {
+        "street": "Daniel Cliff",
+        "city": "Emmaview",
+        "state": "Florida",
+        "zip": "62965"
+    },
+    "contact": {
+        "phone": "724.593.2038",
+        "servicePhone": "800846443"
+    },
+    "birthday": "1968-28-07",
+    "ip": "92.78.9.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Attack star among kid improve. Report they administration their. East four brother each positive dark budget through.",
+        "bio": "Camera realize there claim rather scientist.\nLess floor commercial total attorney. Have but see during number offer foreign clear. Throughout involve land although."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
