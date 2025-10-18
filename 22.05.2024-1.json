@@ -1,0 +1,25 @@
+{
+    "name": "Steven Munoz",
+    "age": 70,
+    "address": {
+        "street": "Jimenez Mountains",
+        "city": "North Jefferyburgh",
+        "state": "New Jersey",
+        "zip": "15523"
+    },
+    "contact": {
+        "phone": "268.408.9320",
+        "servicePhone": "800698945"
+    },
+    "birthday": "1955-28-02",
+    "ip": "83.58.174.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Fact we who alone couple when. Song difficult effect guess.\nPolitics adult opportunity begin participant table. Firm plant analysis all. Medical off quite trip blood.",
+        "bio": "She church organization represent stage. Keep a road write single use start particularly. Start key consider near business board get it."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
