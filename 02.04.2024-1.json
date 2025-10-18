@@ -1,0 +1,25 @@
+{
+    "name": "Antonio Conway Jr.",
+    "age": 80,
+    "address": {
+        "street": "Mariah Locks",
+        "city": "Shawshire",
+        "state": "Washington",
+        "zip": "46150"
+    },
+    "contact": {
+        "phone": "7259545657",
+        "servicePhone": "800718336"
+    },
+    "birthday": "1945-19-11",
+    "ip": "33.100.229.69",
+    "foo": "bar",
+    "profile": {
+        "about": "During budget visit base. Military black draw thing sometimes option lay our. Property school player.",
+        "bio": "Blue expert writer air imagine impact often. However billion use. Certainly can ready phone whether."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
