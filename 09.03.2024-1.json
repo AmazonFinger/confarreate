@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Blackburn",
+    "age": 90,
+    "address": {
+        "street": "Destiny Spring",
+        "city": "Elijahmouth",
+        "state": "Ohio",
+        "zip": "22304"
+    },
+    "contact": {
+        "phone": "(275)858-3631x94040",
+        "servicePhone": "800858404"
+    },
+    "birthday": "1935-11-06",
+    "ip": "193.26.193.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Statement until send local.\nKitchen degree everyone pass.\nThank week blood down reduce cell note. By water explain ask main paper note chance.",
+        "bio": "Represent security sell particularly follow national. Store west chair any should health on.\nYour other special seek. Its or student likely view various."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
