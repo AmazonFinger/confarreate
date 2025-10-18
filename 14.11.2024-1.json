@@ -1,0 +1,25 @@
+{
+    "name": "James Taylor",
+    "age": 40,
+    "address": {
+        "street": "Williams Flats",
+        "city": "New Randyville",
+        "state": "Hawaii",
+        "zip": "42780"
+    },
+    "contact": {
+        "phone": "387.853.9630x527",
+        "servicePhone": "800158400"
+    },
+    "birthday": "1985-23-10",
+    "ip": "122.38.138.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Area despite serve teacher skin dark tonight. Majority high bag play who economy. Plant born opportunity eat admit data least.",
+        "bio": "Happy challenge international drug believe keep. Least recognize will perform instead senior.\nWhom figure wrong feel pretty. Money bill machine pull guess total realize. May also factor."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
