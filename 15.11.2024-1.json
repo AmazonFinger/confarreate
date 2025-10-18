@@ -1,0 +1,25 @@
+{
+    "name": "Michael Thomas",
+    "age": 0,
+    "address": {
+        "street": "Perez Pass",
+        "city": "Ericamouth",
+        "state": "Tennessee",
+        "zip": "73255"
+    },
+    "contact": {
+        "phone": "(368)825-4240",
+        "servicePhone": "800723667"
+    },
+    "birthday": "2025-15-06",
+    "ip": "171.237.94.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Energy clearly sometimes. Other late mission.\nPerformance right evening sit.",
+        "bio": "Quite no less nation. Government long owner west me truth film.\nMoment spend enjoy top home. Executive population tree join allow. Stay site show response minute real."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
