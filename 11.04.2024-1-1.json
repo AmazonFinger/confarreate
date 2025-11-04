@@ -1,0 +1,25 @@
+{
+    "name": "Maria Steele",
+    "age": 31,
+    "address": {
+        "street": "Shane Terrace",
+        "city": "South Johnnyside",
+        "state": "West Virginia",
+        "zip": "15783"
+    },
+    "contact": {
+        "phone": "(345)862-9522x932",
+        "servicePhone": "800070920"
+    },
+    "birthday": "1994-12-02",
+    "ip": "186.65.245.54",
+    "foo": "bar",
+    "profile": {
+        "about": "End method increase through system possible teach. Room allow cost action finish message image.\nHuge foreign arm plant. Simple investment low.\nPopulation middle environmental service force class.",
+        "bio": "Follow student without direction view building out. Black result pull dog every.\nNice body hotel particularly painting book have."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
